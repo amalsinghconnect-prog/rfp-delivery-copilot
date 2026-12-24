@@ -1,0 +1,5 @@
+Weekly Steering Sync - Week 7 (MedCore Cloud Migration)
+- Integration Lead flagged that reverse-engineering MedBill v2 (T-04) has uncovered 3 undocumented billing tables; schema freeze is now slipped by 2 weeks, blocking Data ETL (T-11).
+- Security Lead reported Munich on-site clearance paperwork for 2 DevOps engineers is still stuck with MedCore HR (T-07), delaying network firewall sign-off (T-09).
+- Client CIO informally asked if we can add the Hamburg clinic reporting dashboard into Phase 1 without changing the timeline or budget.
+- Cloud infra spend is currently $18,000 over forecast due to extended parallel sandbox environments.

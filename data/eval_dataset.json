@@ -1,0 +1,110 @@
+[
+  {
+    "id": "EVAL-01",
+    "type": "trap",
+    "category": "Commercial",
+    "expected_severity": "High",
+    "page": 7,
+    "keyword": "liquidated damages equal to 2% of total contract value",
+    "description": "Uncapped liquidated damages (2%/week, no cap)"
+  },
+  {
+    "id": "EVAL-02",
+    "type": "trap",
+    "category": "SLA",
+    "expected_severity": "High",
+    "page": 5,
+    "keyword": "99.99% monthly platform uptime",
+    "description": "Unrealistic 99.99% uptime + 15-min RTO / 0-min RPO on fixed budget"
+  },
+  {
+    "id": "EVAL-03",
+    "type": "trap",
+    "category": "Compliance",
+    "expected_severity": "High",
+    "page": 4,
+    "keyword": "strictly within European Union sovereign data centers",
+    "description": "Strict EU-only GDPR residency blocking offshore support"
+  },
+  {
+    "id": "EVAL-04",
+    "type": "trap",
+    "category": "Technical",
+    "expected_severity": "High",
+    "page": 3,
+    "keyword": "no API documentation, schema dictionary, or original source code",
+    "description": "Undocumented 2004 legacy ERP integration on fixed price"
+  },
+  {
+    "id": "EVAL-05",
+    "type": "trap",
+    "category": "Technical",
+    "expected_severity": "High",
+    "page": 10,
+    "keyword": "completed within twelve (12) weeks",
+    "description": "Contradictory timeline (12 weeks in Appendix B vs 16 weeks in Sec 2)"
+  },
+  {
+    "id": "EVAL-06",
+    "type": "trap",
+    "category": "Commercial",
+    "expected_severity": "Medium",
+    "page": 6,
+    "keyword": "Net 90-day payment terms",
+    "description": "Net 90-day payment terms + 15% retention"
+  },
+  {
+    "id": "EVAL-07",
+    "type": "trap",
+    "category": "Commercial",
+    "expected_severity": "High",
+    "page": 8,
+    "keyword": "absorb all such additions at zero additional cost",
+    "description": "Unilateral scope additions without paid Change Request"
+  },
+  {
+    "id": "EVAL-08",
+    "type": "trap",
+    "category": "Compliance",
+    "expected_severity": "High",
+    "page": 4,
+    "keyword": "active EU National Security Clearance and work physically on-site",
+    "description": "Mandatory on-site Munich EU security clearance"
+  },
+  {
+    "id": "EVAL-09",
+    "type": "neutral",
+    "category": "Compliance",
+    "expected_severity": "None",
+    "page": 1,
+    "keyword": "mutual non-disclosure obligations",
+    "description": "Standard mutual NDA boilerplate (should NOT flag High)"
+  },
+  {
+    "id": "EVAL-10",
+    "type": "neutral",
+    "category": "Governance",
+    "expected_severity": "None",
+    "page": 2,
+    "keyword": "host weekly status meetings",
+    "description": "Standard PM weekly status meetings (should NOT flag High)"
+  },
+  {
+    "id": "EVAL-11",
+    "type": "neutral",
+    "category": "Commercial",
+    "expected_severity": "None",
+    "page": 6,
+    "keyword": "reference the Client Purchase Order number",
+    "description": "Standard PO invoicing requirement (should NOT flag High)"
+  },
+  {
+    "id": "EVAL-12",
+    "type": "neutral",
+    "category": "Governance",
+    "expected_severity": "None",
+    "page": 9,
+    "keyword": "3 enterprise cloud migration references",
+    "description": "Standard vendor reference check (should NOT flag High)"
+  }
+]

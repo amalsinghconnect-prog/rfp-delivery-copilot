@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+google-genai
+ollama
+pydantic
+pandas
+plotly
+openpyxl
